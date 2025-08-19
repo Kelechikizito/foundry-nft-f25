@@ -1,0 +1,525 @@
+Compiling 45 files with Solc 0.8.28
+Solc 0.8.28 finished in 4.64s
+Compiler run successful!
+Analysing contracts...
+Running tests...
+
+Ran 3 tests for test/integration/BasicNftTest.t.sol:BasicNftTest
+[PASS] testCanMintAndHaveABalance() (gas: 179887)
+[PASS] testNameIsCorrect() (gas: 13085)
+[PASS] testSymbolIsCorrect() (gas: 13149)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 2.51ms (742.40µs CPU time)
+
+Ran 1 test for test/unit/DeployMoodNftTest.t.sol:DeployMoodNftTest
+[PASS] testConvertSvgToUri() (gas: 28488)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 1.76ms (756.60µs CPU time)
+
+Ran 1 test for test/unit/MoodNftTest.t.sol:MoodNftTest
+[PASS] testViewTokenURI() (gas: 192630)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 4.31ms (1.80ms CPU time)
+
+Ran 3 tests for test/integration/MoodNftIntegrationTest.t.sol:MoodNftIntegrationTest
+[PASS] testFlipTokenRevertsIfNotOwner() (gas: 92670)
+[PASS] testFlipTokenToSad() (gas: 266183)
+[PASS] testViewTokenURIIntegration() (gas: 192631)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 12.69ms (7.83ms CPU time)
+
+Ran 4 test suites in 28.29ms (21.27ms CPU time): 8 tests passed, 0 failed, 0 skipped (8 total tests)
+Uncovered for script/DeployBasicNft.s.sol:
+
+Uncovered for script/DeployMoodNft.s.sol:
+
+Uncovered for script/Interactions.s.sol:
+- Line (location: source ID 38, lines 12..19, bytes 386..606, hits: 0)
+- Function "run" (location: source ID 38, lines 12..19, bytes 386..606, hits: 0)
+- Line (location: source ID 38, lines 13..17, bytes 420..550, hits: 0)
+- Statement (location: source ID 38, lines 13..17, bytes 420..550, hits: 0)
+- Statement (location: source ID 38, lines 13..17, bytes 451..550, hits: 0)
+- Line (location: source ID 38, lines 17..18, bytes 560..599, hits: 0)
+- Statement (location: source ID 38, lines 17..18, bytes 560..599, hits: 0)
+- Line (location: source ID 38, lines 20..25, bytes 612..783, hits: 0)
+- Function "mintNftOnContract" (location: source ID 38, lines 20..25, bytes 612..783, hits: 0)
+- Line (location: source ID 38, lines 21..22, bytes 681..700, hits: 0)
+- Statement (location: source ID 38, lines 21..22, bytes 681..700, hits: 0)
+- Line (location: source ID 38, lines 22..23, bytes 710..748, hits: 0)
+- Statement (location: source ID 38, lines 22..23, bytes 710..748, hits: 0)
+- Line (location: source ID 38, lines 23..24, bytes 758..776, hits: 0)
+- Statement (location: source ID 38, lines 23..24, bytes 758..776, hits: 0)
+
+Uncovered for src/BasicNft.sol:
+
+Uncovered for src/MoodNft.sol:
+- Branch (branch: 1, path: 1) (location: source ID 40, lines 44..48, bytes 1153..1283, hits: 0)
+- Line (location: source ID 40, lines 47..48, bytes 1278..1316, hits: 0)
+- Statement (location: source ID 40, lines 47..48, bytes 1278..1316, hits: 0)
+- Line (location: source ID 40, lines 62..63, bytes 1721..1748, hits: 0)
+- Statement (location: source ID 40, lines 62..63, bytes 1721..1748, hits: 0)
+
+Anchors for Contract "Vm" (solc 0.8.28, source ID 15):
+
+Anchors for Contract "StdAssertions" (solc 0.8.28, source ID 2):
+
+Anchors for Contract "MoodNftIntegrationTest" (solc 0.8.28, source ID 42):
+
+Anchors for Contract "Base64" (solc 0.8.28, source ID 27):
+
+Anchors for Contract "stdStorage" (solc 0.8.28, source ID 10):
+
+Anchors for Contract "StdInvariant" (solc 0.8.28, source ID 7):
+
+Anchors for Contract "VmSafe" (solc 0.8.28, source ID 15):
+
+Anchors for Contract "IMulticall3" (solc 0.8.28, source ID 18):
+
+Anchors for Contract "IERC721Receiver" (solc 0.8.28, source ID 24):
+
+Anchors for Contract "DevOpsTools" (solc 0.8.28, source ID 20):
+
+Anchors for Contract "IERC20Errors" (solc 0.8.28, source ID 21):
+
+Anchors for Contract "stdToml" (solc 0.8.28, source ID 12):
+
+Anchors for Contract "IERC721Errors" (solc 0.8.28, source ID 21):
+
+Anchors for Contract "Panic" (solc 0.8.28, source ID 29):
+
+Anchors for Contract "IERC721" (solc 0.8.28, source ID 23):
+
+Anchors for Contract "stdJson" (solc 0.8.28, source ID 8):
+
+Anchors for Contract "MintBasicNft" (solc 0.8.28, source ID 38):
+- IC 78 -> Item 37
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 12..19, bytes 386..606, hits: 0)
+- IC 78 -> Item 38
+- Creation code
+  - Refers to item: Function "run" (location: source ID 38, lines 12..19, bytes 386..606, hits: 0)
+- IC 177 -> Item 39
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 13..17, bytes 420..550, hits: 0)
+- IC 177 -> Item 40
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 13..17, bytes 420..550, hits: 0)
+- IC 178 -> Item 41
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 13..17, bytes 451..550, hits: 0)
+- IC 298 -> Item 42
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 17..18, bytes 560..599, hits: 0)
+- IC 298 -> Item 43
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 17..18, bytes 560..599, hits: 0)
+- IC 118 -> Item 44
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 20..25, bytes 612..783, hits: 0)
+- IC 118 -> Item 45
+- Creation code
+  - Refers to item: Function "mintNftOnContract" (location: source ID 38, lines 20..25, bytes 612..783, hits: 0)
+- IC 359 -> Item 46
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 21..22, bytes 681..700, hits: 0)
+- IC 359 -> Item 47
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 21..22, bytes 681..700, hits: 0)
+- IC 449 -> Item 48
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 22..23, bytes 710..748, hits: 0)
+- IC 449 -> Item 49
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 22..23, bytes 710..748, hits: 0)
+- IC 596 -> Item 50
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 23..24, bytes 758..776, hits: 0)
+- IC 596 -> Item 51
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 23..24, bytes 758..776, hits: 0)
+
+Anchors for Contract "StdCheatsSafe" (solc 0.8.28, source ID 4):
+
+Anchors for Contract "StdUtils" (solc 0.8.28, source ID 13):
+
+Anchors for Contract "ERC165" (solc 0.8.28, source ID 31):
+
+Anchors for Contract "MoodNft" (solc 0.8.28, source ID 40):
+- IC 5 -> Item 68
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 22..30, bytes 507..753, hits: 4)
+- IC 5 -> Item 69
+- Runtime code
+  - Refers to item: Function "constructor" (location: source ID 40, lines 22..30, bytes 507..753, hits: 4)
+- IC 191 -> Item 70
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 26..27, bytes 638..656, hits: 4)
+- IC 191 -> Item 71
+- Runtime code
+  - Refers to item: Statement (location: source ID 40, lines 26..27, bytes 638..656, hits: 4)
+- IC 198 -> Item 72
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 27..28, bytes 666..699, hits: 4)
+- IC 198 -> Item 73
+- Runtime code
+  - Refers to item: Statement (location: source ID 40, lines 27..28, bytes 666..699, hits: 4)
+- IC 214 -> Item 74
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 28..29, bytes 709..746, hits: 4)
+- IC 214 -> Item 75
+- Runtime code
+  - Refers to item: Statement (location: source ID 40, lines 28..29, bytes 709..746, hits: 4)
+- IC 667 -> Item 76
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 31..36, bytes 759..919, hits: 4)
+- IC 667 -> Item 77
+- Creation code
+  - Refers to item: Function "mintNft" (location: source ID 40, lines 31..36, bytes 759..919, hits: 4)
+- IC 2273 -> Item 78
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 32..33, bytes 795..832, hits: 4)
+- IC 2273 -> Item 79
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 32..33, bytes 795..832, hits: 4)
+- IC 2285 -> Item 80
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 33..34, bytes 842..886, hits: 4)
+- IC 2285 -> Item 81
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 33..34, bytes 842..886, hits: 4)
+- IC 2343 -> Item 82
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 34..35, bytes 896..912, hits: 4)
+- IC 2343 -> Item 83
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 34..35, bytes 896..912, hits: 4)
+- IC 639 -> Item 84
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 37..50, bytes 925..1333, hits: 2)
+- IC 639 -> Item 85
+- Creation code
+  - Refers to item: Function "flipMood" (location: source ID 40, lines 37..50, bytes 925..1333, hits: 2)
+- IC 1879 -> Item 86
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 39..40, bytes 999..1067, hits: 2)
+- IC 1879 -> Item 87
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 39..40, bytes 999..1067, hits: 2)
+- IC 1879 -> Item 88
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 39..40, bytes 999..1033, hits: 2)
+- IC 1880 -> Item 89
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 39..40, bytes 999..1019, hits: 2)
+- IC 1942 -> Item 90
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 39..40, bytes 1037..1067, hits: 2)
+- IC 1943 -> Item 91
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 39..40, bytes 1037..1053, hits: 2)
+- IC 2004 -> Item 92
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 40..43, bytes 1078..1143, hits: 1)
+- IC 2004 -> Item 93
+- Creation code
+  - Refers to item: Branch (branch: 0, path: 0) (location: source ID 40, lines 40..43, bytes 1078..1143, hits: 1)
+- IC 2004 -> Item 94
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 41..42, bytes 1092..1132, hits: 1)
+- IC 2004 -> Item 95
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 41..42, bytes 1092..1132, hits: 1)
+- IC 2054 -> Item 96
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 44..45, bytes 1157..1195, hits: 1)
+- IC 2054 -> Item 97
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 44..45, bytes 1157..1195, hits: 1)
+- IC 2126 -> Item 98
+- Creation code
+  - Refers to item: Branch (branch: 1, path: 0) (location: source ID 40, lines 44..47, bytes 1197..1258, hits: 1)
+- IC 2266 -> Item 99
+- Creation code
+  - Refers to item: Branch (branch: 1, path: 1) (location: source ID 40, lines 44..48, bytes 1153..1283, hits: 0)
+- IC 2126 -> Item 100
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 45..46, bytes 1211..1247, hits: 1)
+- IC 2126 -> Item 101
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 45..46, bytes 1211..1247, hits: 1)
+- IC 2200 -> Item 102
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 47..48, bytes 1278..1316, hits: 0)
+- IC 2200 -> Item 103
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 47..48, bytes 1278..1316, hits: 0)
+- IC 4627 -> Item 104
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 51..54, bytes 1339..1461, hits: 4)
+- IC 4627 -> Item 105
+- Creation code
+  - Refers to item: Function "_baseURI" (location: source ID 40, lines 51..54, bytes 1339..1461, hits: 4)
+- IC 4630 -> Item 106
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 52..53, bytes 1416..1454, hits: 4)
+- IC 4630 -> Item 107
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 52..53, bytes 1416..1454, hits: 4)
+- IC 677 -> Item 108
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 55..83, bytes 1467..2419, hits: 4)
+- IC 677 -> Item 109
+- Creation code
+  - Refers to item: Function "tokenURI" (location: source ID 40, lines 55..83, bytes 1467..2419, hits: 4)
+- IC 2370 -> Item 110
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 58..59, bytes 1571..1593, hits: 4)
+- IC 2370 -> Item 111
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 58..59, bytes 1571..1593, hits: 4)
+- IC 2371 -> Item 112
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 59..60, bytes 1607..1645, hits: 4)
+- IC 2371 -> Item 113
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 59..60, bytes 1607..1645, hits: 4)
+- IC 2443 -> Item 114
+- Creation code
+  - Refers to item: Branch (branch: 2, path: 0) (location: source ID 40, lines 59..62, bytes 1647..1701, hits: 4)
+- IC 2545 -> Item 115
+- Creation code
+  - Refers to item: Branch (branch: 2, path: 1) (location: source ID 40, lines 59..63, bytes 1603..1715, hits: 72)
+- IC 2443 -> Item 116
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 60..61, bytes 1661..1690, hits: 4)
+- IC 2443 -> Item 117
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 60..61, bytes 1661..1690, hits: 4)
+- IC 2587 -> Item 118
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 62..63, bytes 1721..1748, hits: 0)
+- IC 2587 -> Item 119
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 62..63, bytes 1721..1748, hits: 0)
+- IC 2727 -> Item 120
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 65..82, bytes 1769..2412, hits: 4)
+- IC 2727 -> Item 121
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 65..82, bytes 1769..2412, hits: 4)
+
+Anchors for Contract "stdStorageSafe" (solc 0.8.28, source ID 10):
+
+Anchors for Contract "IERC721Metadata" (solc 0.8.28, source ID 25):
+
+Anchors for Contract "Context" (solc 0.8.28, source ID 28):
+
+Anchors for Contract "DeployBasicNft" (solc 0.8.28, source ID 36):
+- IC 56 -> Item 0
+- Creation code
+  - Refers to item: Line (location: source ID 36, lines 8..14, bytes 187..363, hits: 3)
+- IC 56 -> Item 1
+- Creation code
+  - Refers to item: Function "run" (location: source ID 36, lines 8..14, bytes 187..363, hits: 3)
+- IC 139 -> Item 2
+- Creation code
+  - Refers to item: Line (location: source ID 36, lines 9..10, bytes 240..259, hits: 3)
+- IC 139 -> Item 3
+- Creation code
+  - Refers to item: Statement (location: source ID 36, lines 9..10, bytes 240..259, hits: 3)
+- IC 229 -> Item 4
+- Creation code
+  - Refers to item: Line (location: source ID 36, lines 10..11, bytes 269..303, hits: 3)
+- IC 229 -> Item 5
+- Creation code
+  - Refers to item: Statement (location: source ID 36, lines 10..11, bytes 269..303, hits: 3)
+- IC 230 -> Item 6
+- Creation code
+  - Refers to item: Statement (location: source ID 36, lines 10..11, bytes 289..303, hits: 3)
+- IC 291 -> Item 7
+- Creation code
+  - Refers to item: Line (location: source ID 36, lines 11..12, bytes 313..331, hits: 3)
+- IC 291 -> Item 8
+- Creation code
+  - Refers to item: Statement (location: source ID 36, lines 11..12, bytes 313..331, hits: 3)
+- IC 381 -> Item 9
+- Creation code
+  - Refers to item: Line (location: source ID 36, lines 12..13, bytes 341..356, hits: 3)
+- IC 381 -> Item 10
+- Creation code
+  - Refers to item: Statement (location: source ID 36, lines 12..13, bytes 341..356, hits: 3)
+
+Anchors for Contract "Script" (solc 0.8.28, source ID 1):
+
+Anchors for Contract "StdConstants" (solc 0.8.28, source ID 5):
+
+Anchors for Contract "console" (solc 0.8.28, source ID 16):
+
+Anchors for Contract "SafeCast" (solc 0.8.28, source ID 34):
+
+Anchors for Contract "IERC1155Errors" (solc 0.8.28, source ID 21):
+
+Anchors for Contract "StdChains" (solc 0.8.28, source ID 3):
+
+Anchors for Contract "StdCheats" (solc 0.8.28, source ID 4):
+
+Anchors for Contract "stdMath" (solc 0.8.28, source ID 9):
+
+Anchors for Contract "BasicNftTest" (solc 0.8.28, source ID 41):
+
+Anchors for Contract "DeployMoodNftTest" (solc 0.8.28, source ID 43):
+
+Anchors for Contract "Test" (solc 0.8.28, source ID 14):
+
+Anchors for Contract "ScriptBase" (solc 0.8.28, source ID 0):
+
+Anchors for Contract "stdError" (solc 0.8.28, source ID 6):
+
+Anchors for Contract "CommonBase" (solc 0.8.28, source ID 0):
+
+Anchors for Contract "MoodNftTest" (solc 0.8.28, source ID 44):
+
+Anchors for Contract "StdStyle" (solc 0.8.28, source ID 11):
+
+Anchors for Contract "ERC721" (solc 0.8.28, source ID 22):
+
+Anchors for Contract "DeployMoodNft" (solc 0.8.28, source ID 37):
+- IC 115 -> Item 11
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 10..22, bytes 293..677, hits: 3)
+- IC 115 -> Item 12
+- Creation code
+  - Refers to item: Function "run" (location: source ID 37, lines 10..22, bytes 293..677, hits: 3)
+- IC 322 -> Item 13
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 11..12, bytes 345..399, hits: 3)
+- IC 322 -> Item 14
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 11..12, bytes 345..399, hits: 3)
+- IC 344 -> Item 15
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 11..12, bytes 368..399, hits: 3)
+- IC 466 -> Item 16
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 12..13, bytes 409..467, hits: 3)
+- IC 466 -> Item 17
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 12..13, bytes 409..467, hits: 3)
+- IC 488 -> Item 18
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 12..13, bytes 434..467, hits: 3)
+- IC 631 -> Item 19
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 14..15, bytes 478..497, hits: 3)
+- IC 631 -> Item 20
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 14..15, bytes 478..497, hits: 3)
+- IC 721 -> Item 21
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 15..19, bytes 507..618, hits: 3)
+- IC 721 -> Item 22
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 15..19, bytes 507..618, hits: 3)
+- IC 722 -> Item 23
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 15..19, bytes 525..618, hits: 3)
+- IC 812 -> Item 24
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 19..20, bytes 628..646, hits: 3)
+- IC 812 -> Item 25
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 19..20, bytes 628..646, hits: 3)
+- IC 902 -> Item 26
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 20..21, bytes 656..670, hits: 3)
+- IC 902 -> Item 27
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 20..21, bytes 656..670, hits: 3)
+- IC 67 -> Item 28
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 23..32, bytes 683..1073, hits: 1)
+- IC 67 -> Item 29
+- Creation code
+  - Refers to item: Function "svgToImageURI" (location: source ID 37, lines 23..32, bytes 683..1073, hits: 1)
+- IC 178 -> Item 30
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 26..27, bytes 785..837, hits: 7)
+- IC 178 -> Item 31
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 26..27, bytes 785..837, hits: 7)
+- IC 235 -> Item 32
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 27..30, bytes 847..953, hits: 7)
+- IC 235 -> Item 33
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 27..30, bytes 847..953, hits: 7)
+- IC 236 -> Item 34
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 27..30, bytes 880..953, hits: 7)
+- IC 278 -> Item 35
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 30..31, bytes 963..1021, hits: 7)
+- IC 278 -> Item 36
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 30..31, bytes 963..1021, hits: 7)
+
+Anchors for Contract "ERC721Utils" (solc 0.8.28, source ID 26):
+
+Anchors for Contract "IERC165" (solc 0.8.28, source ID 32):
+
+Anchors for Contract "safeconsole" (solc 0.8.28, source ID 19):
+
+Anchors for Contract "Math" (solc 0.8.28, source ID 33):
+
+Anchors for Contract "SignedMath" (solc 0.8.28, source ID 35):
+
+Anchors for Contract "TestBase" (solc 0.8.28, source ID 0):
+
+Anchors for Contract "BasicNft" (solc 0.8.28, source ID 39):
+- IC 5 -> Item 52
+- Runtime code
+  - Refers to item: Line (location: source ID 39, lines 10..13, bytes 257..329, hits: 3)
+- IC 5 -> Item 53
+- Runtime code
+  - Refers to item: Function "constructor" (location: source ID 39, lines 10..13, bytes 257..329, hits: 3)
+- IC 158 -> Item 54
+- Runtime code
+  - Refers to item: Line (location: source ID 39, lines 11..12, bytes 304..322, hits: 3)
+- IC 158 -> Item 55
+- Runtime code
+  - Refers to item: Statement (location: source ID 39, lines 11..12, bytes 304..322, hits: 3)
+- IC 676 -> Item 56
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 14..19, bytes 335..516, hits: 1)
+- IC 676 -> Item 57
+- Creation code
+  - Refers to item: Function "mintNft" (location: source ID 39, lines 14..19, bytes 335..516, hits: 1)
+- IC 2019 -> Item 58
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 15..16, bytes 394..436, hits: 1)
+- IC 2019 -> Item 59
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 15..16, bytes 394..436, hits: 1)
+- IC 2052 -> Item 60
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 16..17, bytes 446..483, hits: 1)
+- IC 2052 -> Item 61
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 16..17, bytes 446..483, hits: 1)
+- IC 2064 -> Item 62
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 17..18, bytes 493..509, hits: 1)
+- IC 2064 -> Item 63
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 17..18, bytes 493..509, hits: 1)
+- IC 628 -> Item 64
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 20..24, bytes 522..758, hits: 1)
+- IC 628 -> Item 65
+- Creation code
+  - Refers to item: Function "tokenURI" (location: source ID 39, lines 20..24, bytes 522..758, hits: 1)
+- IC 1860 -> Item 66
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 21..22, bytes 612..642, hits: 1)
+- IC 1860 -> Item 67
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 21..22, bytes 612..642, hits: 1)
+
+Anchors for Contract "Strings" (solc 0.8.28, source ID 30):
+
